@@ -1,4 +1,4 @@
-# Lanka Civic AI — Superapp RAG Chatbot Plugin
+# GovCompass LK — Superapp RAG Chatbot Plugin
 
 A trilingual (**English, Sinhala, Tamil**, plus **SinGlish/TanGlish**) Sri Lankan government services chatbot, built as a FastAPI plugin for Superapp integration. It answers only from indexed official sources, cites allowlisted government URLs, and walks citizens through a step-by-step checklist for each service.
 
